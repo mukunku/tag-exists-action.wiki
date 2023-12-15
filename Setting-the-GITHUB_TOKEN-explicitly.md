@@ -8,7 +8,7 @@ However if users still want to provide their own token there are two ways to do 
 This is the old school way of passing your access token. You can use the automatically available `${{ secrets.GITHUB_TOKEN }}` secret or provide your own.
 ```
 - uses: mukunku/tag-exists-action@v1.5.0
-  id: checkTag
+  id: check-tag
   with: 
     tag: 'v1'
   env:
@@ -19,7 +19,7 @@ This is the old school way of passing your access token. You can use the automat
 Our [action.yml](https://github.com/mukunku/tag-exists-action/blob/master/action.yml) defines an input parameter named `github_token` that we don't mention in the readme. It's possible to also provide your access token via this parameter.
 ```
 - uses: mukunku/tag-exists-action@v1.5.0
-  id: checkTag
+  id: check-tag
   with: 
     tag: 'v1'
     github_token: ${{ secrets.GITHUB_TOKEN }}
