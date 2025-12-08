@@ -4,7 +4,7 @@ Starting with version `1.2.0` users no longer have to provide any GitHub access 
 
 However if users want to provide their own token they may do so by passing a `GITHUB_TOKEN` environment variable:
 ```
-- uses: mukunku/tag-exists-action@v1.6.0
+- uses: mukunku/tag-exists-action@v1.7.0
   id: check-tag
   with: 
     tag: 'v1'
